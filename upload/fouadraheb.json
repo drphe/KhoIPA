@@ -273,9 +273,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 188823719,
-      "version": "26.46.72",
+      "size": 189351491,
+      "version": "26.46.74",
       "versions": [
+        {
+          "version": "26.46.74",
+          "marketingVersion": "1.1",
+          "date": "2026-11-29T20:23:07+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- New Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate\n- New: Message Tools: change any message on your phone only (text, sender, time, ticks, reactions, Forwarded/Edited/Deleted) or add new ones. Undo anytime in Local Changes, or tap Changes while editing a chat to see what changed in each message and put back one message or the whole chat\n- Sticker Studio: you can now make stickers with sound, and received sound stickers keep their sound when added to a pack or edited\n- View Once: the Share button now works on WhatsApp's new view-once text messages and shares the text\n- Upload to Video Note: a new sheet to pick, trim and frame your video in one place, with your recent videos one tap away, and the option to send it without sound. Also in the chat bar's + menu as a new Video Note action\n- Send Audio: redesigned into one sheet. Pick from Files, Photos, Media Vault or your recent videos, trim on the waveform, fade in and out, and choose how to send it right there\n- New Protection › Chat Menu Items: choose which Watusi items show when you long-press a chat. Lock in Archive can now be turned off there or on its own page. Spoof Name & Photo moved out of the menu: it's in the chat's Quick Controls\n- Chat Lock: opening a locked chat from a notification now asks for Face ID or your passcode. New Block Notification Actions switch stops replies and reactions from a locked chat's notifications.\n- Backups: uploads to Google Drive are faster, and the screen stays on while a backup or restore runs so it doesn't stop when the phone locks\n- Hide Delivery Receipts: Hide From and Always Send To now work for the contacts you pick while WhatsApp is closed, not only with Everyone\n- You can now turn off the Watusi button on contact and group info pages (Chats › Info Page Action Button)\n- Themes: the App Font now also applies to WhatsApp's Settings / You tab and other screens that kept the system font\n- Themes: fixed the Sent and Delivered tick colors not showing on the latest WhatsApp\n- Send With Return Key: fixed a crash when pressing Return in chats on 26.46\n- Hide Chats › Hide statuses and the Statuses Filter now also hide people from the small status pictures next to the Chats title\n- Status Archive: statuses you post to a channel are no longer saved as your own statuses\n- Statuses Filter: the Add channel status button no longer disappears when the filter is on\n- Status Archive: people who liked your status now also show in its viewers list and view count\n- Online Activity: the online indicator shows again next to members in a group's info page\n- Hide Settings: the hidden button in WhatsApp's Settings now sits right after the Account button instead of leaving a gap before the buttons on the right\n- Fixed WhatsApp sometimes crashing when a message arrives after switching accounts\n- Hide Chats: fixed WhatsApp crashing shortly after launch when Hide media is on and no chat is locked with WhatsApp's Chat Lock\n- Message Scheduler: repeating messages from Watusi 3 no longer keep showing \"Sending Scheduled Message\" after updating\n- Link as Companion: the X button closes the QR screen again\n\nBased on WhatsApp 26.46.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432416-q0tuh/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
+          "size": 189351491
+        },
         {
           "version": "26.46.72",
           "marketingVersion": "1.0.2",
@@ -301,8 +309,8 @@
           "size": 181517277
         }
       ],
-      "versionDate": "2026-11-22T11:29:12+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795347552384-ue65s/net.whatsapp.WhatsApp_26.46.72_watusi_1.0.2_sl.ipa",
+      "versionDate": "2026-11-29T20:23:07+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432416-q0tuh/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -359,9 +367,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 185858031,
-      "version": "26.46.72",
+      "size": 186385901,
+      "version": "26.46.74",
       "versions": [
+        {
+          "version": "26.46.74",
+          "marketingVersion": "1.1",
+          "date": "2026-11-29T20:23:07+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- New Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate\n- New: Message Tools: change any message on your phone only (text, sender, time, ticks, reactions, Forwarded/Edited/Deleted) or add new ones. Undo anytime in Local Changes, or tap Changes while editing a chat to see what changed in each message and put back one message or the whole chat\n- Sticker Studio: you can now make stickers with sound, and received sound stickers keep their sound when added to a pack or edited\n- View Once: the Share button now works on WhatsApp's new view-once text messages and shares the text\n- Upload to Video Note: a new sheet to pick, trim and frame your video in one place, with your recent videos one tap away, and the option to send it without sound. Also in the chat bar's + menu as a new Video Note action\n- Send Audio: redesigned into one sheet. Pick from Files, Photos, Media Vault or your recent videos, trim on the waveform, fade in and out, and choose how to send it right there\n- New Protection › Chat Menu Items: choose which Watusi items show when you long-press a chat. Lock in Archive can now be turned off there or on its own page. Spoof Name & Photo moved out of the menu: it's in the chat's Quick Controls\n- Chat Lock: opening a locked chat from a notification now asks for Face ID or your passcode. New Block Notification Actions switch stops replies and reactions from a locked chat's notifications.\n- Backups: uploads to Google Drive are faster, and the screen stays on while a backup or restore runs so it doesn't stop when the phone locks\n- Hide Delivery Receipts: Hide From and Always Send To now work for the contacts you pick while WhatsApp is closed, not only with Everyone\n- You can now turn off the Watusi button on contact and group info pages (Chats › Info Page Action Button)\n- Themes: the App Font now also applies to WhatsApp's Settings / You tab and other screens that kept the system font\n- Themes: fixed the Sent and Delivered tick colors not showing on the latest WhatsApp\n- Send With Return Key: fixed a crash when pressing Return in chats on 26.46\n- Hide Chats › Hide statuses and the Statuses Filter now also hide people from the small status pictures next to the Chats title\n- Status Archive: statuses you post to a channel are no longer saved as your own statuses\n- Statuses Filter: the Add channel status button no longer disappears when the filter is on\n- Status Archive: people who liked your status now also show in its viewers list and view count\n- Online Activity: the online indicator shows again next to members in a group's info page\n- Hide Settings: the hidden button in WhatsApp's Settings now sits right after the Account button instead of leaving a gap before the buttons on the right\n- Fixed WhatsApp sometimes crashing when a message arrives after switching accounts\n- Hide Chats: fixed WhatsApp crashing shortly after launch when Hide media is on and no chat is locked with WhatsApp's Chat Lock\n- Message Scheduler: repeating messages from Watusi 3 no longer keep showing \"Sending Scheduled Message\" after updating\n- Link as Companion: the X button closes the QR screen again\n\nBased on base app 26.46.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-nwrms/com.fouadraheb.watusi_26.46.74_watusi_1.1_sl.ipa",
+          "size": 186385901
+        },
         {
           "version": "26.46.72",
           "marketingVersion": "1.0.2",
@@ -387,8 +403,8 @@
           "size": 178687775
         }
       ],
-      "versionDate": "2026-11-22T11:29:12+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795347552384-0atpo/com.fouadraheb.watusi_26.46.72_watusi_1.0.2_sl.ipa",
+      "versionDate": "2026-11-29T20:23:07+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-nwrms/com.fouadraheb.watusi_26.46.74_watusi_1.1_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -445,9 +461,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 197777768,
-      "version": "26.46.72",
+      "size": 198255087,
+      "version": "26.46.74",
       "versions": [
+        {
+          "version": "26.46.74",
+          "marketingVersion": "1.1",
+          "date": "2026-11-29T20:23:07+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- New Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate\n- New: Message Tools: change any message on your phone only (text, sender, time, ticks, reactions, Forwarded/Edited/Deleted) or add new ones. Undo anytime in Local Changes, or tap Changes while editing a chat to see what changed in each message and put back one message or the whole chat\n- Sticker Studio: you can now make stickers with sound, and received sound stickers keep their sound when added to a pack or edited\n- View Once: the Share button now works on WhatsApp's new view-once text messages and shares the text\n- Upload to Video Note: a new sheet to pick, trim and frame your video in one place, with your recent videos one tap away, and the option to send it without sound. Also in the chat bar's + menu as a new Video Note action\n- Send Audio: redesigned into one sheet. Pick from Files, Photos, Media Vault or your recent videos, trim on the waveform, fade in and out, and choose how to send it right there\n- New Protection › Chat Menu Items: choose which Watusi items show when you long-press a chat. Lock in Archive can now be turned off there or on its own page. Spoof Name & Photo moved out of the menu: it's in the chat's Quick Controls\n- Chat Lock: opening a locked chat from a notification now asks for Face ID or your passcode. New Block Notification Actions switch stops replies and reactions from a locked chat's notifications.\n- Backups: uploads to Google Drive are faster, and the screen stays on while a backup or restore runs so it doesn't stop when the phone locks\n- Hide Delivery Receipts: Hide From and Always Send To now work for the contacts you pick while WhatsApp is closed, not only with Everyone\n- You can now turn off the Watusi button on contact and group info pages (Chats › Info Page Action Button)\n- Themes: the App Font now also applies to WhatsApp's Settings / You tab and other screens that kept the system font\n- Themes: fixed the Sent and Delivered tick colors not showing on the latest WhatsApp\n- Send With Return Key: fixed a crash when pressing Return in chats on 26.46\n- Hide Chats › Hide statuses and the Statuses Filter now also hide people from the small status pictures next to the Chats title\n- Status Archive: statuses you post to a channel are no longer saved as your own statuses\n- Statuses Filter: the Add channel status button no longer disappears when the filter is on\n- Status Archive: people who liked your status now also show in its viewers list and view count\n- Online Activity: the online indicator shows again next to members in a group's info page\n- Hide Settings: the hidden button in WhatsApp's Settings now sits right after the Account button instead of leaving a gap before the buttons on the right\n- Fixed WhatsApp sometimes crashing when a message arrives after switching accounts\n- Hide Chats: fixed WhatsApp crashing shortly after launch when Hide media is on and no chat is locked with WhatsApp's Chat Lock\n- Message Scheduler: repeating messages from Watusi 3 no longer keep showing \"Sending Scheduled Message\" after updating\n- Link as Companion: the X button closes the QR screen again\n\nBased on WhatsApp Business 26.46.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-5loz1/net.whatsapp.WhatsAppSMB_26.46.74_watusi_1.1_sl.ipa",
+          "size": 198255087
+        },
         {
           "version": "26.46.72",
           "marketingVersion": "1.0.2",
@@ -473,8 +497,8 @@
           "size": 188082892
         }
       ],
-      "versionDate": "2026-11-22T11:29:12+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795347552384-vvqru/net.whatsapp.WhatsAppSMB_26.46.72_watusi_1.0.2_sl.ipa",
+      "versionDate": "2026-11-29T20:23:07+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-5loz1/net.whatsapp.WhatsAppSMB_26.46.74_watusi_1.1_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -531,9 +555,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 194778994,
-      "version": "26.46.72",
+      "size": 195256279,
+      "version": "26.46.74",
       "versions": [
+        {
+          "version": "26.46.74",
+          "marketingVersion": "1.1",
+          "date": "2026-11-29T20:23:07+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- New Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate\n- New: Message Tools: change any message on your phone only (text, sender, time, ticks, reactions, Forwarded/Edited/Deleted) or add new ones. Undo anytime in Local Changes, or tap Changes while editing a chat to see what changed in each message and put back one message or the whole chat\n- Sticker Studio: you can now make stickers with sound, and received sound stickers keep their sound when added to a pack or edited\n- View Once: the Share button now works on WhatsApp's new view-once text messages and shares the text\n- Upload to Video Note: a new sheet to pick, trim and frame your video in one place, with your recent videos one tap away, and the option to send it without sound. Also in the chat bar's + menu as a new Video Note action\n- Send Audio: redesigned into one sheet. Pick from Files, Photos, Media Vault or your recent videos, trim on the waveform, fade in and out, and choose how to send it right there\n- New Protection › Chat Menu Items: choose which Watusi items show when you long-press a chat. Lock in Archive can now be turned off there or on its own page. Spoof Name & Photo moved out of the menu: it's in the chat's Quick Controls\n- Chat Lock: opening a locked chat from a notification now asks for Face ID or your passcode. New Block Notification Actions switch stops replies and reactions from a locked chat's notifications.\n- Backups: uploads to Google Drive are faster, and the screen stays on while a backup or restore runs so it doesn't stop when the phone locks\n- Hide Delivery Receipts: Hide From and Always Send To now work for the contacts you pick while WhatsApp is closed, not only with Everyone\n- You can now turn off the Watusi button on contact and group info pages (Chats › Info Page Action Button)\n- Themes: the App Font now also applies to WhatsApp's Settings / You tab and other screens that kept the system font\n- Themes: fixed the Sent and Delivered tick colors not showing on the latest WhatsApp\n- Send With Return Key: fixed a crash when pressing Return in chats on 26.46\n- Hide Chats › Hide statuses and the Statuses Filter now also hide people from the small status pictures next to the Chats title\n- Status Archive: statuses you post to a channel are no longer saved as your own statuses\n- Statuses Filter: the Add channel status button no longer disappears when the filter is on\n- Status Archive: people who liked your status now also show in its viewers list and view count\n- Online Activity: the online indicator shows again next to members in a group's info page\n- Hide Settings: the hidden button in WhatsApp's Settings now sits right after the Account button instead of leaving a gap before the buttons on the right\n- Fixed WhatsApp sometimes crashing when a message arrives after switching accounts\n- Hide Chats: fixed WhatsApp crashing shortly after launch when Hide media is on and no chat is locked with WhatsApp's Chat Lock\n- Message Scheduler: repeating messages from Watusi 3 no longer keep showing \"Sending Scheduled Message\" after updating\n- Link as Companion: the X button closes the QR screen again\n\nBased on base app 26.46.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-9tqju/com.fouadraheb.watusiSMB_26.46.74_watusi_1.1_sl.ipa",
+          "size": 195256279
+        },
         {
           "version": "26.46.72",
           "marketingVersion": "1.0.2",
@@ -559,8 +591,8 @@
           "size": 185217779
         }
       ],
-      "versionDate": "2026-11-22T11:29:12+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795347552384-5nbdc/com.fouadraheb.watusiSMB_26.46.72_watusi_1.0.2_sl.ipa",
+      "versionDate": "2026-11-29T20:23:07+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-9tqju/com.fouadraheb.watusiSMB_26.46.74_watusi_1.1_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     }
