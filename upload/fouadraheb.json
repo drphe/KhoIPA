@@ -273,9 +273,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 189351491,
-      "version": "26.46.74",
+      "size": 195830822,
+      "version": "26.47.74",
       "versions": [
+        {
+          "version": "26.47.74",
+          "marketingVersion": "1.2",
+          "date": "2026-12-07T19:34:22+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.47.\n- Private Notifications: new Notification Icon option to show the WhatsApp icon, initials or a photo you choose beside private notifications. Private Notifications now has its own section in Protection. Also fixed notifications still showing the contact's real name and photo\n- Contact Spoofing: notifications and call notifications now show the spoofed name and never the real photo, also when they arrive while WhatsApp is closed (TrollStore and jailbreak). Also fixed the real photo showing on the Contact Info page\n- Backups: clearer Restore Backup: shows the item, each device's model and each backup's versions, asks before erasing your data\n- Full screen viewer: captions are redesigned. Long ones show two lines with \"more\"; tap to read the whole caption in a glass panel where links and numbers are tappable and you can copy the text. Swipe down to close it\n- Updates: new Copy Caption in the long-press menu of photo and video statuses\n- Message History: new Keep In option to keep deleted and edited messages in all chats except the ones you pick, or only in the chats you pick. New Keep For option removes kept messages after 1, 7 or 30 days, in all chats or only the ones you pick (starred messages always stay)\n- Send Audio: new Speed and Voice Effect options\n- Hide Settings: the hidden button is back on the right side of WhatsApp's Settings\n- Fixed chats sometimes showing more than once in the chat list, with a tap opening a different chat\n- Statuses Filter: new option to hide statuses from channels you follow\n- Statuses Bar: the filter is now a small badge on My Status instead of a full tile; tap it to show everyone for now or turn the filter back on (Show Filter Button turns it off)\n- Statuses Bar: new option to hide WhatsApp's own statuses row in Chats, so only the Statuses Bar shows (on by default).\n- Statuses Bar: fixed some contacts still showing twice\n- Hide Chats: fixed statuses of some hidden chats still showing in Updates with Hide From › Statuses on\n- Hide Chats: a hidden chat opened from outside Hidden Chats (like New Chat) now looks like a new chat, with WhatsApp's \"end-to-end encrypted\" notice instead of a blank screen\n- Contact picker: selected names now show on two lines, and long-pressing one shows the full name\n- Call Recordings: fixed Share, Save to Vault and Delete hiding behind the tab bar when selecting recordings in the Recordings tab\n- Backups: fixed a new backup sometimes deleting old backups from another iPhone\n- Online List: limited to 50 contacts, so it no longer freezes on \"Nobody online\" with a long list\n- Watusi is now available in Simplified Chinese\n\nBased on WhatsApp 26.47.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-tha6k/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
+          "size": 195830822
+        },
         {
           "version": "26.46.74",
           "marketingVersion": "1.1",
@@ -309,8 +317,8 @@
           "size": 181517277
         }
       ],
-      "versionDate": "2026-11-29T20:23:07+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432416-q0tuh/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
+      "versionDate": "2026-12-07T19:34:22+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-tha6k/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -367,9 +375,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 186385901,
-      "version": "26.46.74",
+      "size": 192820018,
+      "version": "26.47.74",
       "versions": [
+        {
+          "version": "26.47.74",
+          "marketingVersion": "1.2",
+          "date": "2026-12-07T19:34:22+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.47.\n- Private Notifications: new Notification Icon option to show the WhatsApp icon, initials or a photo you choose beside private notifications. Private Notifications now has its own section in Protection. Also fixed notifications still showing the contact's real name and photo\n- Contact Spoofing: notifications and call notifications now show the spoofed name and never the real photo, also when they arrive while WhatsApp is closed (TrollStore and jailbreak). Also fixed the real photo showing on the Contact Info page\n- Backups: clearer Restore Backup: shows the item, each device's model and each backup's versions, asks before erasing your data\n- Full screen viewer: captions are redesigned. Long ones show two lines with \"more\"; tap to read the whole caption in a glass panel where links and numbers are tappable and you can copy the text. Swipe down to close it\n- Updates: new Copy Caption in the long-press menu of photo and video statuses\n- Message History: new Keep In option to keep deleted and edited messages in all chats except the ones you pick, or only in the chats you pick. New Keep For option removes kept messages after 1, 7 or 30 days, in all chats or only the ones you pick (starred messages always stay)\n- Send Audio: new Speed and Voice Effect options\n- Hide Settings: the hidden button is back on the right side of WhatsApp's Settings\n- Fixed chats sometimes showing more than once in the chat list, with a tap opening a different chat\n- Statuses Filter: new option to hide statuses from channels you follow\n- Statuses Bar: the filter is now a small badge on My Status instead of a full tile; tap it to show everyone for now or turn the filter back on (Show Filter Button turns it off)\n- Statuses Bar: new option to hide WhatsApp's own statuses row in Chats, so only the Statuses Bar shows (on by default).\n- Statuses Bar: fixed some contacts still showing twice\n- Hide Chats: fixed statuses of some hidden chats still showing in Updates with Hide From › Statuses on\n- Hide Chats: a hidden chat opened from outside Hidden Chats (like New Chat) now looks like a new chat, with WhatsApp's \"end-to-end encrypted\" notice instead of a blank screen\n- Contact picker: selected names now show on two lines, and long-pressing one shows the full name\n- Call Recordings: fixed Share, Save to Vault and Delete hiding behind the tab bar when selecting recordings in the Recordings tab\n- Backups: fixed a new backup sometimes deleting old backups from another iPhone\n- Online List: limited to 50 contacts, so it no longer freezes on \"Nobody online\" with a long list\n- Watusi is now available in Simplified Chinese\n\nBased on base app 26.47.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-kurc0/com.fouadraheb.watusi_26.47.74_watusi_1.2_sl.ipa",
+          "size": 192820018
+        },
         {
           "version": "26.46.74",
           "marketingVersion": "1.1",
@@ -403,8 +419,8 @@
           "size": 178687775
         }
       ],
-      "versionDate": "2026-11-29T20:23:07+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-nwrms/com.fouadraheb.watusi_26.46.74_watusi_1.1_sl.ipa",
+      "versionDate": "2026-12-07T19:34:22+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-kurc0/com.fouadraheb.watusi_26.47.74_watusi_1.2_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -461,9 +477,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 198255087,
-      "version": "26.46.74",
+      "size": 204723852,
+      "version": "26.47.74",
       "versions": [
+        {
+          "version": "26.47.74",
+          "marketingVersion": "1.2",
+          "date": "2026-12-07T19:34:22+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.47.\n- Private Notifications: new Notification Icon option to show the WhatsApp icon, initials or a photo you choose beside private notifications. Private Notifications now has its own section in Protection. Also fixed notifications still showing the contact's real name and photo\n- Contact Spoofing: notifications and call notifications now show the spoofed name and never the real photo, also when they arrive while WhatsApp is closed (TrollStore and jailbreak). Also fixed the real photo showing on the Contact Info page\n- Backups: clearer Restore Backup: shows the item, each device's model and each backup's versions, asks before erasing your data\n- Full screen viewer: captions are redesigned. Long ones show two lines with \"more\"; tap to read the whole caption in a glass panel where links and numbers are tappable and you can copy the text. Swipe down to close it\n- Updates: new Copy Caption in the long-press menu of photo and video statuses\n- Message History: new Keep In option to keep deleted and edited messages in all chats except the ones you pick, or only in the chats you pick. New Keep For option removes kept messages after 1, 7 or 30 days, in all chats or only the ones you pick (starred messages always stay)\n- Send Audio: new Speed and Voice Effect options\n- Hide Settings: the hidden button is back on the right side of WhatsApp's Settings\n- Fixed chats sometimes showing more than once in the chat list, with a tap opening a different chat\n- Statuses Filter: new option to hide statuses from channels you follow\n- Statuses Bar: the filter is now a small badge on My Status instead of a full tile; tap it to show everyone for now or turn the filter back on (Show Filter Button turns it off)\n- Statuses Bar: new option to hide WhatsApp's own statuses row in Chats, so only the Statuses Bar shows (on by default).\n- Statuses Bar: fixed some contacts still showing twice\n- Hide Chats: fixed statuses of some hidden chats still showing in Updates with Hide From › Statuses on\n- Hide Chats: a hidden chat opened from outside Hidden Chats (like New Chat) now looks like a new chat, with WhatsApp's \"end-to-end encrypted\" notice instead of a blank screen\n- Contact picker: selected names now show on two lines, and long-pressing one shows the full name\n- Call Recordings: fixed Share, Save to Vault and Delete hiding behind the tab bar when selecting recordings in the Recordings tab\n- Backups: fixed a new backup sometimes deleting old backups from another iPhone\n- Online List: limited to 50 contacts, so it no longer freezes on \"Nobody online\" with a long list\n- Watusi is now available in Simplified Chinese\n\nBased on WhatsApp Business 26.47.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-hbgnd/net.whatsapp.WhatsAppSMB_26.47.74_watusi_1.2_sl.ipa",
+          "size": 204723852
+        },
         {
           "version": "26.46.74",
           "marketingVersion": "1.1",
@@ -497,8 +521,8 @@
           "size": 188082892
         }
       ],
-      "versionDate": "2026-11-29T20:23:07+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-5loz1/net.whatsapp.WhatsAppSMB_26.46.74_watusi_1.1_sl.ipa",
+      "versionDate": "2026-12-07T19:34:22+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-hbgnd/net.whatsapp.WhatsAppSMB_26.47.74_watusi_1.2_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -555,9 +579,17 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "If you always allow access to your location, you can choose to share your live location, and it will update even when you're not using the app. If you only allow access while using the app, you can only send your current location or a nearby place."
         }
       },
-      "size": 195256279,
-      "version": "26.46.74",
+      "size": 201683226,
+      "version": "26.47.74",
       "versions": [
+        {
+          "version": "26.47.74",
+          "marketingVersion": "1.2",
+          "date": "2026-12-07T19:34:22+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.47.\n- Private Notifications: new Notification Icon option to show the WhatsApp icon, initials or a photo you choose beside private notifications. Private Notifications now has its own section in Protection. Also fixed notifications still showing the contact's real name and photo\n- Contact Spoofing: notifications and call notifications now show the spoofed name and never the real photo, also when they arrive while WhatsApp is closed (TrollStore and jailbreak). Also fixed the real photo showing on the Contact Info page\n- Backups: clearer Restore Backup: shows the item, each device's model and each backup's versions, asks before erasing your data\n- Full screen viewer: captions are redesigned. Long ones show two lines with \"more\"; tap to read the whole caption in a glass panel where links and numbers are tappable and you can copy the text. Swipe down to close it\n- Updates: new Copy Caption in the long-press menu of photo and video statuses\n- Message History: new Keep In option to keep deleted and edited messages in all chats except the ones you pick, or only in the chats you pick. New Keep For option removes kept messages after 1, 7 or 30 days, in all chats or only the ones you pick (starred messages always stay)\n- Send Audio: new Speed and Voice Effect options\n- Hide Settings: the hidden button is back on the right side of WhatsApp's Settings\n- Fixed chats sometimes showing more than once in the chat list, with a tap opening a different chat\n- Statuses Filter: new option to hide statuses from channels you follow\n- Statuses Bar: the filter is now a small badge on My Status instead of a full tile; tap it to show everyone for now or turn the filter back on (Show Filter Button turns it off)\n- Statuses Bar: new option to hide WhatsApp's own statuses row in Chats, so only the Statuses Bar shows (on by default).\n- Statuses Bar: fixed some contacts still showing twice\n- Hide Chats: fixed statuses of some hidden chats still showing in Updates with Hide From › Statuses on\n- Hide Chats: a hidden chat opened from outside Hidden Chats (like New Chat) now looks like a new chat, with WhatsApp's \"end-to-end encrypted\" notice instead of a blank screen\n- Contact picker: selected names now show on two lines, and long-pressing one shows the full name\n- Call Recordings: fixed Share, Save to Vault and Delete hiding behind the tab bar when selecting recordings in the Recordings tab\n- Backups: fixed a new backup sometimes deleting old backups from another iPhone\n- Online List: limited to 50 contacts, so it no longer freezes on \"Nobody online\" with a long list\n- Watusi is now available in Simplified Chinese\n\nBased on base app 26.47.74.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-5yjbx/com.fouadraheb.watusiSMB_26.47.74_watusi_1.2_sl.ipa",
+          "size": 201683226
+        },
         {
           "version": "26.46.74",
           "marketingVersion": "1.1",
@@ -591,8 +623,8 @@
           "size": 185217779
         }
       ],
-      "versionDate": "2026-11-29T20:23:07+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432415-9tqju/com.fouadraheb.watusiSMB_26.46.74_watusi_1.1_sl.ipa",
+      "versionDate": "2026-12-07T19:34:22+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-5yjbx/com.fouadraheb.watusiSMB_26.47.74_watusi_1.2_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     }
