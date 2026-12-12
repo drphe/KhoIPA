@@ -71,16 +71,16 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings."
         }
       },
-      "size": 347981101,
+      "size": 347995303,
       "version": "458.0.0",
       "versions": [
         {
           "version": "458.0.0",
-          "marketingVersion": "7.4",
-          "date": "2026-12-10T17:41:47+00:00",
-          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on Instagram 458.0.0.",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-ufrnb/com.burbn.instagram_458.0.0_regram_7.4_sl_noplugs.ipa",
-          "size": 347981101
+          "marketingVersion": "7.4.1",
+          "date": "2026-12-11T18:09:15+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).\n- Feature Flags: fixed Try These picks missing on Instagram 458 (Instants, Friends Row, Custom Chat Themes and more), and picks turning on the wrong flags.\n- Fixed Instagram crashing a few seconds after launch on some accounts.\n\nBased on Instagram 458.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-hvzjo/com.burbn.instagram_458.0.0_regram_7.4.1_sl_noplugs.ipa",
+          "size": 347995303
         },
         {
           "version": "457.0.0",
@@ -115,8 +115,8 @@
           "size": 296298875
         }
       ],
-      "versionDate": "2026-12-10T17:41:47+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-ufrnb/com.burbn.instagram_458.0.0_regram_7.4_sl_noplugs.ipa",
+      "versionDate": "2026-12-11T18:09:15+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-hvzjo/com.burbn.instagram_458.0.0_regram_7.4.1_sl_noplugs.ipa",
       "patreon": {},
       "download_page_url": ""
     },
@@ -171,16 +171,16 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings."
         }
       },
-      "size": 344632562,
+      "size": 344646764,
       "version": "458.0.0",
       "versions": [
         {
           "version": "458.0.0",
-          "marketingVersion": "7.4",
-          "date": "2026-12-10T17:41:47+00:00",
-          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on base app 458.0.0.",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
-          "size": 344632562
+          "marketingVersion": "7.4.1",
+          "date": "2026-12-11T18:09:15+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).\n- Feature Flags: fixed Try These picks missing on Instagram 458 (Instants, Friends Row, Custom Chat Themes and more), and picks turning on the wrong flags.\n- Fixed Instagram crashing a few seconds after launch on some accounts.\n\nBased on base app 458.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
+          "size": 344646764
         },
         {
           "version": "457.0.0",
@@ -215,8 +215,8 @@
           "size": 293405643
         }
       ],
-      "versionDate": "2026-12-10T17:41:47+00:00",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
+      "versionDate": "2026-12-11T18:09:15+00:00",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022429-afd1d/com.fouadraheb.regram_458.0.0_regram_7.4.1_sl.ipa",
       "patreon": {},
       "download_page_url": ""
     },
